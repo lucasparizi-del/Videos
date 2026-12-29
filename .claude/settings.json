@@ -1,0 +1,5 @@
+{
+  "enabledPlugins": {
+    "video-cleanup@anthropic-plugin-directory": true
+  }
+}
